@@ -1,0 +1,66 @@
+/* Configurações Globais e Variáveis */
+:root {
+    --primary-color: rgb(73, 13, 151);
+    --primary-hover: rgb(58, 10, 120);
+    --text-light: #ffffff;
+    --text-dark: #333333;
+    --bg-button: #ffffff;
+    --border-color: #000000;
+    --font-main: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    line-height: 1.6;
+}
+
+/* Header Estilizado */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 1rem 0; /* padding-block moderno */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+/* Navegação */
+nav {
+    display: flex;
+    gap: 1.5rem; /* gap em rem para melhor escalabilidade */
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    background-color: var(--bg-button);
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px; /* Cantos levemente arredondados ficam mais modernos */
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+/* Estados de Interação (Melhores Práticas de UX) */
+nav a:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px); /* Pequeno salto ao passar o mouse */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+nav a:active {
+    transform: translateY(0);
+}

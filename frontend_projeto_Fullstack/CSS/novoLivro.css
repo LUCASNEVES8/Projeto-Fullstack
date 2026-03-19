@@ -1,0 +1,85 @@
+/* Reutilizando a paleta de cores do Header */
+:root {
+    --primary-color: rgb(73, 13, 151);
+    --primary-hover: rgb(58, 10, 120);
+    --bg-light: #f4f7f6;
+    --text-light: #ffffff;
+    --border-radius: 8px;
+    --shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+body {
+    background-color: var(--bg-light);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    /* Centralização moderna usando Flexbox no body ou margin auto */
+    margin: auto; 
+    width: 100%;
+    max-width: 500px;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+main h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+/* Estilização do Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: -5px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Estilização do Botão de Enviar */
+input[type="submit"] {
+    margin-top: 10px;
+    padding: 15px;
+    background-color: #ffffff;
+    color: var(--primary-color);
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-2px);
+}
+
+input[type="submit"]:active {
+    transform: translateY(0);
+}
